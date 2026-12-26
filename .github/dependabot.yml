@@ -16,3 +16,7 @@ updates:
     labels:
       - "dependencies"
       - "chore"
+    ignore:
+      - dependency-name: "phpunit/phpunit"
+        update-types:
+          - "version-update:semver-major"
